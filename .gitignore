@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Mac
+.DS_Store
+
+# Model files
+yolov8n.pt
+
+# Outputs
+outputs/
+
+# Misc
+.env
+*.egg-info/
