@@ -28,3 +28,4 @@ outputs/
 # Misc
 .env
 *.egg-info/
+db/*.db
